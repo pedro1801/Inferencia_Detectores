@@ -1,0 +1,17 @@
+Nome,Contagem
+VPG (01).mp4,20
+VPG (02).mp4,20
+VPG (03).mp4,30
+VPG (04).mp4,30
+VPG (05).mp4,36
+VPG (06).mp4,50
+VPG (07).mp4,50
+VPG (08).mp4,80   
+VPG (09).mp4,80
+VPG (10).mp4,90
+VPG (11).mp4,60
+VPG (12).mp4,58   
+VPG (13).mp4,43   
+VPG (14).mp4,75 
+VPG (15).mp4,16   
+VPG (16).mp4,20
